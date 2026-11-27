@@ -1,0 +1,26 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "{\n  \"conflicting_claim\": \"Superstitions improve performance on tasks like golfing.\",\n  \"conflict_type\": \"replication_failure\",\n  \"explanation\": \"Paper A found that activating superstitions improves performance in golfing. Paper B found that lucky balls did not improve golf performance. The later study failed to reproduce the earlier result.\"\n}",
+        "extra_content": {
+          "google": {
+            "thought_signature": "EpYBCpMBAVjVB3t1nxoYiCUDCOsOW9MKtB4TJK+yNUZL8p2KZZ3fidgXNO3NeraT5r61a7EGau8cVDaDsSexWU6h990WfunPHzAtvqfBDvuTUj3t6jmEs6QFJPHy6wLfv/L2Z00BlQaxwtvsjTW1AgWBlq+KXOdFvnTyJwwAcuMZH233acROFEtcXFBjOHRg5iPbyPlIpRAS"
+          }
+        },
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1795776054,
+  "id": "NV4Ja4b8KpyX3boPnr22qQs",
+  "model": "gemini-3.5-flash-lite",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 74,
+    "prompt_tokens": 722,
+    "total_tokens": 796
+  }
+}

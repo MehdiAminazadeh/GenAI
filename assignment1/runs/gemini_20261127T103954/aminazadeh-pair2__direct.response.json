@@ -1,0 +1,26 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "{\n  \"conflicting_claim\": \"The B-mode polarization excess is caused by inflationary gravitational waves rather than polarized dust emission.\",\n  \"conflict_type\": \"contradictory_results\",\n  \"explanation\": \"Paper A reports an excess of B-mode power attributed to inflationary gravitational waves. Paper B finds that the signal is explained by polarized dust. Therefore, the two studies reach opposing conclusions.\"\n}",
+        "extra_content": {
+          "google": {
+            "thought_signature": "EpYBCpMBAVjVB3v90rNAVfMVJcWMgxHuPWehkAermim14N0soz/ZUEQ8YTUsoi9QDIjk95dgOlY0hyYPU/VVAbWRFNlSB/AeFolUUEVB8DBZ1nVFC3pB07jwPG4NignPBZ33cbdAQJWbMoGwFRe4RF03M7wsGe+h635uh9DpFOkDghpyEhlWBVAefbzoV3YDr3zR9n53RuiP"
+          }
+        },
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1795776024,
+  "id": "Fl4Ja6itKNDvxs0PiO7x2Ag",
+  "model": "gemini-3.5-flash-lite",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 87,
+    "prompt_tokens": 1123,
+    "total_tokens": 1210
+  }
+}

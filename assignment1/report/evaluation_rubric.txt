@@ -1,0 +1,38 @@
+Evaluation rubric
+
+Type match
+Use exact equality with the gold category.
+Record defensible alternative categories in notes.
+
+Claim match
+yes: The answer identifies the disputed claim and its relevant scope.
+partial: The answer identifies the topic but omits an important condition.
+no: The answer identifies another claim or reverses the findings.
+
+Explanation quality
+1: The explanation is wrong or unsupported.
+2: The explanation contains major errors or reverses a key finding.
+3: The explanation captures the disagreement but misses an important mechanism or scope condition.
+4: The explanation is accurate, with one minor omission.
+5: The explanation matches the reference's core findings and relevant limitations.
+
+Pair-specific checks
+Pair 1: Distinguish adaptive learning-rate variance from parameter-update magnitude.
+Pair 1: Do not claim universal RAdam superiority over tuned warmup.
+Pair 2: Preserve the original dust caveat and the role of new frequency data.
+Pair 2: Do not interpret an upper limit as proof of zero primordial tensors.
+Pair 3: Restrict the failed replication to the putting experiment.
+Pair 3: Note relevant population or task differences when the supplied evidence supports them.
+
+Evidence limits
+Assess what the answer says against the full-paper reference.
+Also note which omissions follow from abstract-only inputs.
+Do not require the model to invent missing methods or numbers.
+Separate unsupported claims from clearly stated uncertainty.
+
+Failure documentation
+Use an actual output file.
+Describe the wrong category, incorrect claim, or misleading explanation.
+Cite the paper evidence that corrects the error.
+Mark proposed explanations for the model's error as hypotheses.
+Do not invent a failure when every assessed answer is correct.

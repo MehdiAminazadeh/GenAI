@@ -52,6 +52,6 @@ The full PDF remains authoritative for mathematical notation.
 Both prompting strategies receive exactly the same normalized input.
 
 Preparation status
-Codex prepared these files before any experiment.
-No live API calls occurred.
-The student must review the references before running experiments.
+Reference preparation preceded the model experiments.
+The completed run contains six live Gemini responses.
+The reference answers and evaluation scores await student review.
