@@ -5,25 +5,23 @@ Compare three paper pairs using two prompting strategies and evaluate the six mo
 
 ## Requirements
 
-- Use Python 3.10 or newer.
-- Use a Gemini API key from Google AI Studio.
-- Run the commands below in PowerShell from the repository folder.
+- Use Python 3.10 or newer
+- Use a Gemini API key from Google AI Studio
+- Run the commands below in PowerShell from the repository folder
 
-The experiment runner uses Python's standard library. It requires no additional Python packages.
+The experiment runner uses Python's standard library. It requires no additional Python packages
 
 ## Repository files
 
-- `inputs/`: Paper titles and abstract texts for three pairs.
-- `gold/`: Reference claims, conflict categories, explanations, and supporting evidence.
-- `papers/manifest.json`: Paper links, versions, and file hashes.
-- `prompts/common.txt`: Shared instructions and output requirements.
-- `prompts/direct.txt`: Direct prompting strategy.
-- `prompts/structured.txt`: Structured prompting strategy.
-- `src/run_experiment.py`: Experiment runner and verification commands.
-- `runs/`: Requests, responses, run settings, and evaluation files.
-- `report/evaluation_rubric.txt`: Evaluation criteria.
-- `report/main.tex`: LaTeX report source.
-
+- `inputs/`: Paper titles and abstract texts for three pairs
+- `gold/`: Reference claims, conflict categories, explanations, and supporting evidence
+- `papers/manifest.json`: Paper links, versions, and file hashes
+- `prompts/common.txt`: Shared instructions and output requirements
+- `prompts/direct.txt`: Direct prompting strategy
+- `prompts/structured.txt`: Structured prompting strategy
+- `src/run_experiment.py`: Experiment runner and verification commands
+- `runs/`: Requests, responses, run settings, and evaluation files
+- `report/evaluation_rubric.txt`: Evaluation criteria
 ## Set the API key
 
 Run this command without changing the quoted prompt text:
@@ -51,9 +49,9 @@ A successful run prints six `completed` lines and saves its files under `runs/<r
 
 Each case produces these files:
 
-- `*.request.json`: Exact model request, including instructions and paper texts.
-- `*.response.json`: Raw API response.
-- `*.output.json`: Parsed claim, conflict category, and explanation.
+- `*.request.json`: Exact model request, including instructions and paper texts
+- `*.response.json`: Raw API response
+- `*.output.json`: Parsed claim, conflict category, and explanation
 
 The run also saves `manifest.json` and `evaluation.csv`.
 The manifest records model settings, timestamps, source hashes, and request metadata.
