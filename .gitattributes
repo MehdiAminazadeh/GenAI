@@ -1,3 +1,0 @@
-# Preserve exact bytes for provenance hashes across operating systems.
-* -text
-*.pdf binary

@@ -1,1 +1,0 @@
-# The runner uses Python 3.10 or newer and the standard library.

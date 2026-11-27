@@ -1,5 +1,0 @@
-{
-  "conflicting_claim": "Does RAdam outperform vanilla Adam with warmup, or do they perform identically?",
-  "conflict_type": "contradictory_results",
-  "explanation": "Paper A claims RAdam effectively improves training stability over vanilla Adam. Paper B finds simple untuned warmup performs identically to RAdam. Therefore, the papers present opposing findings on the necessity of RAdam."
-}
