@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "The B-mode polarization excess is caused by primordial gravitational waves rather than galactic dust.",
+  "conflict_type": "outdated_information",
+  "explanation": "Paper A found an excess B-mode power signal indicating primordial gravitational waves. Paper B found strong evidence for dust and no statistically significant tensor modes. Newer Planck data and joint analysis challenged the earlier claim."
+}

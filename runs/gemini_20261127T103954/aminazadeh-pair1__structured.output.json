@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "RAdam improves training stability and outperforms vanilla Adam with warmup.",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A claims RAdam effectively rectifies adaptive learning rate variance and surpasses Adam. Paper B demonstrates that simple untuned warmup performs identically to RAdam. The disagreement stems from opposing findings regarding the necessity of variance rectification versus update magnitude."
+}

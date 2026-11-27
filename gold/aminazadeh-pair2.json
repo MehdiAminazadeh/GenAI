@@ -1,0 +1,21 @@
+{
+  "pair_id": "aminazadeh-pair2",
+  "domain": "cosmology",
+  "paper_a": {
+    "title": "Detection of B-Mode Polarization at Degree Angular Scales by BICEP2",
+    "authors": "P. A. R. Ade et al. (BICEP2 Collaboration)",
+    "year": 2014,
+    "doi_or_url": "https://doi.org/10.1103/PhysRevLett.112.241101"
+  },
+  "paper_b": {
+    "title": "Joint Analysis of BICEP2/Keck Array and Planck Data",
+    "authors": "P. A. R. Ade et al. (BICEP2/Keck and Planck Collaborations)",
+    "year": 2015,
+    "doi_or_url": "https://doi.org/10.1103/PhysRevLett.114.101301"
+  },
+  "conflicting_claim": "The BICEP2 degree-scale B-mode excess favors a primordial gravitational-wave signal after accounting for available foreground evidence.",
+  "conflict_type": "outdated_information",
+  "evidence_a": "arXiv:1403.3985v3, Section XI.A, PDF p. 19, Figures 10-11: r = 0.20 (+0.07/-0.05), before foreground subtraction. Section XII, PDF p. 22: the authors favor tensors but cannot exclude stronger dust emission.",
+  "evidence_b": "arXiv:1502.00612v2, Section III.B, PDF p. 10, Figure 6: r = 0.048 (+0.035/-0.032). The joint fit detects dust at 5.1 sigma and gives r < 0.12 at 95% confidence. Section VI, PDF p. 15, rejects interpreting the residual as a primordial B-mode detection.",
+  "explanation": "Paper A favors a primordial tensor contribution, while acknowledging that stronger dust emission could explain the excess. Paper B adds Planck frequency data and finds significant dust without significant primordial tensors. The updated evidence changes the interpretation, supporting outdated_information as the dominant category. Paper B does not establish that r equals zero."
+}

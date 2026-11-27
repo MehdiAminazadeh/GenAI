@@ -1,0 +1,21 @@
+{
+  "pair_id": "aminazadeh-pair3",
+  "domain": "experimental psychology",
+  "paper_a": {
+    "title": "Keep Your Fingers Crossed! How Superstition Improves Performance",
+    "authors": "Lysann Damisch; Barbara Stoberock; Thomas Mussweiler",
+    "year": 2010,
+    "doi_or_url": "https://doi.org/10.1177/0956797610372631"
+  },
+  "paper_b": {
+    "title": "Replication of the Superstition and Performance Study by Damisch, Stoberock, and Mussweiler (2010)",
+    "authors": "Robert J. Calin-Jageman; Tracy L. Caldwell",
+    "year": 2014,
+    "doi_or_url": "https://doi.org/10.1027/1864-9335/a000190"
+  },
+  "conflicting_claim": "Calling a golf ball lucky improves performance on a ten-putt golf task.",
+  "conflict_type": "replication_failure",
+  "evidence_a": "Experiment 1, Results and discussion, journal p. 1015: lucky-ball participants average 6.42 successful putts; controls average 4.75. The study reports n = 28, p < .05, and Cohen's d = 0.83.",
+  "evidence_b": "Experiment 1, Table 2, journal p. 243: lucky-ball participants average 4.73 successful putts; controls average 4.62. The study reports n = 124, p = .77, and d = 0.05. Table 3 also reports d = 0.05 for the enhanced replication.",
+  "explanation": "Paper A reports a substantial putting benefit from describing a ball as lucky. Paper B targets that result and finds nearly identical performance across two replications. The replication uses US participants and a longer putting distance to match task difficulty. These findings challenge the golf result, without testing every task in Paper A."
+}

@@ -1,0 +1,57 @@
+Reference-answer notes
+
+The six assignment categories overlap.
+Each gold file selects one dominant category.
+Exact-match scores measure agreement with that choice.
+A different category can remain scientifically defensible.
+Explain that ambiguity when evaluating outputs.
+
+Pair 1: Adam warmup
+The disputed claim concerns warmup's variance explanation.
+Liu Sections 3.1 and 4.3 support this explanation.
+Ma Sections 3.2 and 3.3 examine moment dependence and update magnitudes.
+Liu Section 5.2 already reports similar translation results with tuned warmup.
+Avoid treating the pair as proof that RAdam always beats tuned Adam.
+Methodological disagreement fits the analytical quantity and comparison setup.
+Contradictory results can describe the opposing mechanistic conclusions more broadly.
+
+Pair 2: BICEP2
+Use arXiv:1403.3985v3, not the initial v1 announcement.
+The revised abstract explicitly preserves the possibility of stronger dust emission.
+Section XI.A reports r=0.20 before foreground subtraction.
+The quoted seven-sigma significance depends on that model.
+It does not establish a foreground-independent primordial detection.
+The joint analysis adds Planck frequency information.
+Section III.B reports r=0.048, with asymmetric uncertainty, and r<0.12 at 95% confidence.
+It finds strong dust evidence without significant primordial tensor evidence.
+Outdated information captures the change after new data.
+Methodological disagreement also describes the changed foreground treatment.
+This is not an independent replication using the same information.
+The later upper limit does not prove that r equals zero.
+
+Pair 3: Superstition
+Compare Damisch Experiment 1 with the direct putting replications.
+The original reports n=28 and means of 6.42 versus 4.75 successful putts.
+The first replication reports n=124 and means of 4.73 versus 4.62.
+Its Table 2 reports p=.77 and d=.05.
+The second replication also reports d=.05 in Table 3.
+The replication changes the participant population and adjusts putting distance for comparable difficulty.
+Report those scope differences alongside the replication failure.
+Do not generalize the result to every superstition task.
+The published second replication contains inconsistent sample counts.
+The gold file therefore uses the first replication for sample-size evidence.
+
+Input preparation
+All six fixed inputs use abstracts from the reviewed PDFs.
+PyMuPDF version 1.24.11 generated the text.
+Normalization expands Unicode ligatures and joins broken lines.
+The script removes the RAdam abstract's source-code footnote marker.
+It restores lexical hyphens in rule-of-thumb and map-based.
+PDF extraction can flatten subscripts and superscripts.
+The full PDF remains authoritative for mathematical notation.
+Both prompting strategies receive exactly the same normalized input.
+
+Preparation status
+Codex prepared these files before any experiment.
+No live API calls occurred.
+The student must review the references before running experiments.

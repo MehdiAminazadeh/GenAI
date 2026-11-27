@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Activating superstitious beliefs improves subsequent task performance by increasing perceived self-efficacy.",
+  "conflict_type": "replication_failure",
+  "explanation": "Paper A found that superstitions improve performance in tasks like golfing. Paper B failed to replicate this exact golf performance benefit. The later replication observed no effect of lucky items."
+}
