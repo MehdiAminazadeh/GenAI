@@ -3,13 +3,25 @@
 
 Compare three paper pairs using two prompting strategies and evaluate the six model responses.
 
+The runner combines the shared instructions with one strategy and the two paper abstracts.
+It sends this request to Gemini, validates the answer, and saves the JSON files.
+It repeats this process for both strategies across all three pairs.
+
 ## Requirements
 
 - Use Python 3.10 or newer
 - Use a Gemini API key from Google AI Studio
-- Run the commands below in PowerShell from the repository folder
+- Run the commands below in PowerShell from inside `assignment1`
 
 The experiment runner uses Python's standard library. It requires no additional Python packages
+
+After cloning the repository, enter the assignment folder:
+
+```powershell
+cd GenAI/assignment1
+```
+
+If your terminal already opens inside `assignment1`, skip this command.
 
 ## Repository files
 
@@ -22,6 +34,7 @@ The experiment runner uses Python's standard library. It requires no additional 
 - `src/run_experiment.py`: Experiment runner and verification commands
 - `runs/`: Requests, responses, run settings, and evaluation files
 - `report/evaluation_rubric.txt`: Evaluation criteria
+
 ## Set the API key
 
 Run this command without changing the quoted prompt text:
@@ -46,6 +59,7 @@ python src/run_experiment.py run --provider gemini --model gemini-3.5-flash-lite
 Use a new run ID for each experiment.
 Keep the same paper texts for both strategies.
 A successful run prints six `completed` lines and saves its files under `runs/<run_id>/`.
+The program reads the prompts from `prompts/`; you do not need to paste them into the terminal.
 
 Each case produces these files:
 
@@ -55,6 +69,21 @@ Each case produces these files:
 
 The run also saves `manifest.json` and `evaluation.csv`.
 The manifest records model settings, timestamps, source hashes, and request metadata.
+
+Display the first JSON answer:
+
+```powershell
+Get-Content "runs/$runId/aminazadeh-pair1__direct.output.json" -Raw
+```
+
+Each answer contains `conflicting_claim`, `conflict_type`, and `explanation`.
+List all six answer files:
+
+```powershell
+Get-ChildItem "runs/$runId" -Filter '*.output.json'
+```
+
+If authentication fails, enter a valid Gemini key and start again with a new run ID.
 
 ## Verify and evaluate
 
@@ -75,3 +104,12 @@ The program calculates exact category matches.
 Review claim matches as `yes`, `partial`, or `no`.
 Score explanation quality from 1 to 5 and record supporting notes.
 Check all scores against the reference answers and paper evidence.
+
+Run the offline code tests:
+
+```powershell
+python -m unittest discover -s tests -v
+```
+
+These tests use mock responses and make no API requests.
+New live responses may differ from the saved responses, even with temperature zero.
