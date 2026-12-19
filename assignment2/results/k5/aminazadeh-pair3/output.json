@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Activating a superstition improves putting performance.",
+  "conflict_type": "replication_failure",
+  "explanation": "Paper A found that participants performed better with an ostensibly lucky ball [A014]. Paper B found that participants told they had a lucky ball performed almost identically to controls [B002]. Paper B failed to replicate the original finding of Paper A [B002]."
+}

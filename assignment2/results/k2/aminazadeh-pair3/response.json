@@ -1,0 +1,26 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "{\n  \"conflicting_claim\": \"Activating a good-luck superstition improves golf putting performance.\",\n  \"conflict_type\": \"replication_failure\",\n  \"explanation\": \"Paper A found that participants performed better with a lucky ball than with a neutral ball [A014]. Paper B found no significant difference in golf putts made between the superstition and control groups [B038]. This constitutes a replication failure because the later study could not reproduce the earlier performance benefit [B038].\"\n}",
+        "extra_content": {
+          "google": {
+            "thought_signature": "EqQBCqEBAVjVB3uyQq1CuUnpxDU+Gi5RKayopJuqDrBL7eS54xqmVKQA0tCLQplgO5jDO1I25PiG+d/UA7A/7apNn0ADIejz2V3wJxSY2trLmSzBei+qqHZ0SNRGwSQe1bxqJ5n2yFbpBwMJ+sQF/TXJHwVkTfYMesd1BBNUYC+ycQyvI6GQRgpL2MQyxRGPedah2z3VwF4Atwq9K+Z8CnIyUtOfeGI="
+          }
+        },
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1797606537,
+  "id": "hEwla8L_H--0kdUP6sG24Ao",
+  "model": "gemini-3.5-flash-lite",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 109,
+    "prompt_tokens": 1371,
+    "total_tokens": 1480
+  }
+}

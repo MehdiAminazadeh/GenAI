@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Untuned warmup with Adam performs equivalently to RAdam in typical practical settings.",
+  "conflict_type": "contradictory_results",
+  "explanation": "RAdam requires less hyperparameter tuning than Adam with warmup on CIFAR10 [A050]. Simple untuned warmup of Adam performs identically to RAdam in typical practical settings [B003]. The exact reason why Adam necessitates warmup remains an unresolved question [B057]."
+}

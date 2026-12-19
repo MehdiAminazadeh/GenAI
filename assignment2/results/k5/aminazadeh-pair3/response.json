@@ -1,0 +1,26 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "{\n  \"conflicting_claim\": \"Activating a superstition improves putting performance.\",\n  \"conflict_type\": \"replication_failure\",\n  \"explanation\": \"Paper A found that participants performed better with an ostensibly lucky ball [A014]. Paper B found that participants told they had a lucky ball performed almost identically to controls [B002]. Paper B failed to replicate the original finding of Paper A [B002].\"\n}",
+        "extra_content": {
+          "google": {
+            "thought_signature": "EqMBCqABAVjVB3t/a+QDnPkxs5ayocejLazU26+3jQDRpvwjkEqMstMGOCQ+ueAzsd8T6yb8bCZxQ07RCedJoNHCaVlTNCD06S7iUpSchl4cGLckVBEIBoQ/XEO9c4wy0VvNOBbt/aNNwnlQA1E3EWaqUUqCfaUfV9ooKOQcpKyOhdskj5sbTG71MkACK+dB49FxfNPjyhr/746pPvFAJ9Vw1ZUo+Q=="
+          }
+        },
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1797606602,
+  "id": "rEwla6voCpmUvdIP2tC_kAg",
+  "model": "gemini-3.5-flash-lite",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 95,
+    "prompt_tokens": 2443,
+    "total_tokens": 2538
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "pair": "aminazadeh-pair3",
+  "k": 5,
+  "query": "How many successful putts did participants make with a lucky golf ball compared with controls? Golf experiment results, condition means and effect size.",
+  "passages": {
+    "A": [
+      {
+        "page": 2,
+        "section": "Experiment 1 / Method",
+        "text": "Participants and design. We recruited 28 university students (12 males, 16 females) as participants and randomly assigned them to a superstition-activated or a control condition. Materials and procedure. Participants were asked to engage in a 10-trial putting task. A pretest revealed that more than 80% of our participant population believed in good luck, so to activate the superstition, we linked the concept of good luck to the ball participants used during the task (Van Raalte, Brewer, Nemeroff, & Linder, 1991). Specifically, while handing the ball over to the participants, the experimenter said, “Here is your ball. So far it has turned out to be a lucky ball” (superstition-activated condition) or “This is the ball everyone has used so far” (control condition). Finally, participants performed the required 10 putts from a distance of 100 cm.",
+        "id": "A013",
+        "score": 0.650557
+      },
+      {
+        "page": 2,
+        "section": "Experiment 1 / Results and discussion",
+        "text": "We used the number of hits as our central dependent measure, with “hits” defined as successful putts (when the ball actually ended up where it was supposed to be). As predicted, participants performed better when playing with an ostensibly lucky ball (M = 6.42, SD = 1.88) rather than a neutral ball (M = 4.75, SD = 2.15), t(26) = 2.14, p < .05, Cohen’s d = 0.83. These findings are an initial demonstration of the performance benefits of superstitions. Individuals indeed performed better if a good-luck-related superstition was activated. To further substantiate this finding, we conducted a second experiment in which we activated a different superstition and assessed performance benefits in a different task. Specifically, participants were or were not exposed to the commonly used superstitious phrase “I keep my fingers crossed” before engaging in a motor-dexterity task.",
+        "id": "A014",
+        "score": 0.611314
+      },
+      {
+        "page": 2,
+        "section": "Experiment 1",
+        "text": "Experiment 1 was designed to examine for the first time whether activating a superstition improves subsequent performance. Specifically, we activated the superstitious concept of good luck by associating it with the ball participants used in a putting task.",
+        "id": "A012",
+        "score": 0.529572
+      },
+      {
+        "page": 2,
+        "section": "Experiment 2 / Method",
+        "text": "Participants and design. We recruited 51 female university students as participants and randomly assigned them to one of three experimental conditions: superstition activated (“I press the thumbs for you,” which is the German equivalent to the English expression “I keep my fingers crossed”), first control (“I press the watch for you”), or second control (“on ‘go’ you go”). Materials and procedure. Participants were first informed that they would engage in a motor-dexterity task. They were given a transparent plastic cube, which contained 36 little balls and a fixed slab with 36 little holes in it. Participants were instructed to place each ball as quickly as possible into one of the holes by carefully tilting the cube in different directions. For participants in the experimental condition, a superstition",
+        "id": "A015",
+        "score": 0.489116
+      },
+      {
+        "page": 5,
+        "section": "General Discussion",
+        "text": "In fact, correlational support for this possibility exists in the realm of sports. Buhrmann and Zaugg (1981) found that for competitive basketball players, superstitious beliefs and performance are positively related: Superior teams, as well as superior players within a team, exhibit more superstitious behaviors. In light of the present findings, this suggests that even in real-life performance situations, superstitious thoughts and behaviors result in performance benefits. Although in combination our four experiments draw a consistent picture of the performance benefits of superstitions, there may be some ambiguities concerning the individual studies. Regarding Experiments 3 and 4, for example, one might wonder whether the reported difference in performance resulted from the presence or from the absence of the lucky object.",
+        "id": "A038",
+        "score": 0.448877
+      }
+    ],
+    "B": [
+      {
+        "page": 5,
+        "section": "Table 2",
+        "text": "Table 2. Effects of superstition on golf performance Control Superstition Mean difference Effect size Measure M(SD) M(SD) M [95% CI] d Golf putts made 4.62 (2.13) 4.73 (1.96) 0.11 [−0.62, 0.83] 0.05 Manipulation checks: Felt lucky prior to task 1.64 (0.93) 2.55 (1.36) 0.91 [0.50, 1.32] 0.47 Felt lucky after task 2.02 (1.26) 2.48 (1.30) 0.47 [0.10, 0.93] 0.36 Quality control: Recalled prompt 58/58 (100%) 42/66 (63%) Golf putts made 4.62 (2.13) 4.79 (1.97) 0.17 [−0.66, 0.99] 0.08 Notes. Control group n = 58, superstition-activated group n = 66. Note that manipulation checks were retrospective ratings made after the task. Under quality control, putts made are only for those participants who passed the quality control task.",
+        "id": "B038",
+        "score": 0.670388
+      },
+      {
+        "page": 4,
+        "section": "Experiment 1 / Procedure",
+        "text": "Participants were recruited during down-time in their laboratory class sessions. Volunteers were escorted to the research room one at a time by a research assistant. Upon arrival, the researcher asked the participant to complete the initial portion of the computerized questionnaire, including informed consent, demographics, cover story, and task explanation. The researcher then explained the task again and handed the participant the golf ball, saying either ‘‘Here is the ball. So far it has turned out to be a lucky ball’’ (superstition-activated group) or ‘‘This is the ball everyone has used so far’’ (control group). Participants then completed the golf task (10 putts).",
+        "id": "B025",
+        "score": 0.644578
+      },
+      {
+        "page": 2,
+        "section": "Table 1",
+        "text": "Table 1. Summary of studies examining the effect of superstition on performance Study Superstition Prime Dependent Variable n/group Power if d = 0.83 Damisch et al. (2010) Experiment 1 Experimenter labeled ball lucky Golf task 14 0.55 Experiment 2* Experimenter wished good luck Motor-dexterity task 17 0.64 Experiment 3 Presence of self-selected lucky charm Memory game 20 0.71 Experiment 4 Presence of self-selected lucky charm Anagram task 15 0.58 Damisch (2008) Study 2 Experimenter made shot and labeled ball lucky Golf task 14 0.55 Study 5 Subliminal priming for word ‘‘luck’’ Tetris 14 0.55 Lee et al. (2011) Experiment 1 Told using a professional golfer’s putter Golf task 20 0.71 Aruguete et al.",
+        "id": "B009",
+        "score": 0.627457
+      },
+      {
+        "page": 5,
+        "section": "Table 3",
+        "text": "Table 3. Effects of enhanced superstition activation on golf performance Control Superstition Mean difference Effect size Measure M(SD) M(SD) M [95% CI] d Golf putts made 4.02 (2.20) 4.12 (2.01) 0.10 [−0.69, 0.90] 0.05 Manipulation checks: Felt lucky prior to task 2.02 (0.93) 2.86 (1.4) 0.85 [0.38, 1.30] 0.68 Felt lucky after task 2.07 (0.95) 2.46 (1.28) 3.47 [−0.04, 0.81] 0.34 Quality control: Recognized ball 54/54 (100%) 66 of 67 (99%) Notes. Control group n = 54, superstition-activated group n = 66 (one participant who failed quality-control task excluded from data analysis). Note that manipulation checks were retrospective ratings made after the task.",
+        "id": "B039",
+        "score": 0.613009
+      },
+      {
+        "page": 1,
+        "section": "Abstract",
+        "text": "A recent series of experiments suggests that fostering superstitions can substantially improve performance on a variety of motor and cognitive tasks (Damisch, Stoberock, & Mussweiler, 2010). We conducted two high-powered and precise replications of one of these experiments, examining if telling participants they had a lucky golf ball could improve their performance on a 10-shot golf task relative to controls. We found that the effect of superstition on performance is elusive: Participants told they had a lucky ball performed almost identically to controls. Our failure to replicate the target study was not due to lack of impact, lack of statistical power, differences in task difficulty, nor differences in participant belief in luck.",
+        "id": "B002",
+        "score": 0.59907
+      }
+    ]
+  }
+}

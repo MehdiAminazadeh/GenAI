@@ -1,0 +1,39 @@
+{
+  "pair": "aminazadeh-pair3",
+  "k": 2,
+  "query": "How many successful putts did participants make with a lucky golf ball compared with controls? Golf experiment results, condition means and effect size.",
+  "passages": {
+    "A": [
+      {
+        "page": 2,
+        "section": "Experiment 1 / Method",
+        "text": "Participants and design. We recruited 28 university students (12 males, 16 females) as participants and randomly assigned them to a superstition-activated or a control condition. Materials and procedure. Participants were asked to engage in a 10-trial putting task. A pretest revealed that more than 80% of our participant population believed in good luck, so to activate the superstition, we linked the concept of good luck to the ball participants used during the task (Van Raalte, Brewer, Nemeroff, & Linder, 1991). Specifically, while handing the ball over to the participants, the experimenter said, “Here is your ball. So far it has turned out to be a lucky ball” (superstition-activated condition) or “This is the ball everyone has used so far” (control condition). Finally, participants performed the required 10 putts from a distance of 100 cm.",
+        "id": "A013",
+        "score": 0.650557
+      },
+      {
+        "page": 2,
+        "section": "Experiment 1 / Results and discussion",
+        "text": "We used the number of hits as our central dependent measure, with “hits” defined as successful putts (when the ball actually ended up where it was supposed to be). As predicted, participants performed better when playing with an ostensibly lucky ball (M = 6.42, SD = 1.88) rather than a neutral ball (M = 4.75, SD = 2.15), t(26) = 2.14, p < .05, Cohen’s d = 0.83. These findings are an initial demonstration of the performance benefits of superstitions. Individuals indeed performed better if a good-luck-related superstition was activated. To further substantiate this finding, we conducted a second experiment in which we activated a different superstition and assessed performance benefits in a different task. Specifically, participants were or were not exposed to the commonly used superstitious phrase “I keep my fingers crossed” before engaging in a motor-dexterity task.",
+        "id": "A014",
+        "score": 0.611314
+      }
+    ],
+    "B": [
+      {
+        "page": 5,
+        "section": "Table 2",
+        "text": "Table 2. Effects of superstition on golf performance Control Superstition Mean difference Effect size Measure M(SD) M(SD) M [95% CI] d Golf putts made 4.62 (2.13) 4.73 (1.96) 0.11 [−0.62, 0.83] 0.05 Manipulation checks: Felt lucky prior to task 1.64 (0.93) 2.55 (1.36) 0.91 [0.50, 1.32] 0.47 Felt lucky after task 2.02 (1.26) 2.48 (1.30) 0.47 [0.10, 0.93] 0.36 Quality control: Recalled prompt 58/58 (100%) 42/66 (63%) Golf putts made 4.62 (2.13) 4.79 (1.97) 0.17 [−0.66, 0.99] 0.08 Notes. Control group n = 58, superstition-activated group n = 66. Note that manipulation checks were retrospective ratings made after the task. Under quality control, putts made are only for those participants who passed the quality control task.",
+        "id": "B038",
+        "score": 0.670388
+      },
+      {
+        "page": 4,
+        "section": "Experiment 1 / Procedure",
+        "text": "Participants were recruited during down-time in their laboratory class sessions. Volunteers were escorted to the research room one at a time by a research assistant. Upon arrival, the researcher asked the participant to complete the initial portion of the computerized questionnaire, including informed consent, demographics, cover story, and task explanation. The researcher then explained the task again and handed the participant the golf ball, saying either ‘‘Here is the ball. So far it has turned out to be a lucky ball’’ (superstition-activated group) or ‘‘This is the ball everyone has used so far’’ (control group). Participants then completed the golf task (10 putts).",
+        "id": "B025",
+        "score": 0.644578
+      }
+    ]
+  }
+}

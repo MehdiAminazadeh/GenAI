@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Activating a good-luck superstition improves golf putting performance.",
+  "conflict_type": "replication_failure",
+  "explanation": "Paper A found that participants performed better with a lucky ball than with a neutral ball [A014]. Paper B found no significant difference in golf putts made between the superstition and control groups [B038]. This constitutes a replication failure because the later study could not reproduce the earlier performance benefit [B038]."
+}

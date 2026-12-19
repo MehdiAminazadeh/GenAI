@@ -1,0 +1,39 @@
+{
+  "pair": "aminazadeh-pair1",
+  "k": 2,
+  "query": "Why does warmup stabilize Adam training? Adaptive learning rate variance, early update magnitude, and RAdam compared with untuned warmup.",
+  "passages": {
+    "A": [
+      {
+        "page": 3,
+        "section": "2 PRELIMINARIES AND MOTIVATIONS",
+        "text": "updates. Warmup essentially reduces the impact of these problematic updates to avoid the convergence problem. In the following sections, we focus our analysis on learning rate warmup for the Adam algorithm, while it can be applied to other algorithms that use similar adaptive learning rate (ψ(.)) designs, e.g., RMSprop (Hinton et al., 2012) and Nadam (Dozat, 2016).",
+        "id": "A017",
+        "score": 0.782529
+      },
+      {
+        "page": 2,
+        "section": "1 INTRODUCTION",
+        "text": "conduct warmup. Thus, researchers typically use different settings in different applications and have to take a trial-and-error approach, which can be tedious and time-consuming. In this paper, we conduct both empirical and theoretical analysis of the convergence issue to identify its origin. We show that its root cause is: the adaptive learning rate has undesirably large variance in the early stage of model training, due to the limited amount of training samples being used. Thus, to reduce such variance, it is better to use smaller learning rates in the first few epochs of training, which justifies the warmup heuristic. Inspired by our analysis results, we propose a new variant of Adam, called Rectified Adam (RAdam), which explicitly rectifies the variance of the adaptive learning rate based on derivations.",
+        "id": "A007",
+        "score": 0.704261
+      }
+    ],
+    "B": [
+      {
+        "page": 1,
+        "section": "Abstract",
+        "text": "We then provide some “rule-ofthumb” warmup schedules, and we demonstrate that simple untuned warmup of Adam performs more-or-less identically to RAdam in typical practical settings. We conclude by suggesting that practitioners stick to linear warmup with Adam, with a sensible default being linear warmup over 2/(1 −β2) training iterations.",
+        "id": "B003",
+        "score": 0.777359
+      },
+      {
+        "page": 7,
+        "section": "7 Conclusion",
+        "text": "We obviate RAdam by providing two simple “rule-of-thumb” warmup schedules for Adam, both of which require no tuning. Linear warmup of Adam’s learning rate over 2 · (1 −β2)−1 iterations is functionally equivalent to RAdam across a wide range of settings. Hence, we suggest that practitioners considering the need for untuned warmup of Adam’s learning rate first try linear warmup over 2·(1−β2)−1 training iterations.",
+        "id": "B063",
+        "score": 0.766012
+      }
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Untuned warmup with Adam performs equivalently to RAdam in typical practical settings.",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A proposes RAdam to explicitly rectify the variance of the adaptive learning rate [A007]. Paper B demonstrates that simple untuned warmup of Adam performs identically to RAdam [B003]. The available text does not provide further evidence to resolve this disagreement."
+}

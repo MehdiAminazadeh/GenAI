@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "The measured B-mode polarization signal originates from primordial gravitational waves rather than galactic dust.",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A reported a high-confidence detection of B-mode polarization attributed to primordial gravitational waves [A163]. Paper B found strong evidence for dust and no statistically significant evidence for tensor modes [B023]. This disagreement arises because joint analysis with Planck data accounts for polarized dust emission [B023]."
+}

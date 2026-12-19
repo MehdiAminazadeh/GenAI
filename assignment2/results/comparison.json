@@ -1,0 +1,102 @@
+[
+  {
+    "pair": "aminazadeh-pair1",
+    "k": 2,
+    "gold": "methodological_disagreement",
+    "assignment1": "contradictory_results",
+    "rag": "contradictory_results",
+    "assignment1_claim": "RAdam improves training stability and outperforms vanilla Adam with warmup.",
+    "rag_claim": "Untuned warmup with Adam performs equivalently to RAdam in typical practical settings.",
+    "gold_claim": "Reducing adaptive learning-rate variance explains warmup's stabilizing effect in Adam.",
+    "citations": 2,
+    "sentences": 3,
+    "uncited_sentences": [
+      "The available text does not provide further evidence to resolve this disagreement."
+    ],
+    "cited_explanation": "Paper A proposes RAdam to explicitly rectify the variance of the adaptive learning rate [A007]. Paper B demonstrates that simple untuned warmup of Adam performs identically to RAdam [B003].",
+    "evidence_a": "Section 3.1, Figures 1-3: Adam-2k and Adam-eps motivate the variance-reduction explanation. Section 4.3 connects RAdam's correction with warmup. Section 5.2, Figure 7: the authors report lower tuning needs than heuristic warmup. Table 2 already reports similar translation performance with tuned warmup.",
+    "evidence_b": "Section 3.2, Figure 1b: correlated moment estimates undermine analysis of the adaptive learning-rate factor alone. The first update has constant magnitude when epsilon equals zero. Section 3.3, Figure 2 examines large initial update magnitudes. Section 5, Tables 1-3 finds similar performance with untuned warmup."
+  },
+  {
+    "pair": "aminazadeh-pair2",
+    "k": 2,
+    "gold": "outdated_information",
+    "assignment1": "outdated_information",
+    "rag": "contradictory_results",
+    "assignment1_claim": "The B-mode polarization excess is caused by primordial gravitational waves rather than galactic dust.",
+    "rag_claim": "BICEP2 detected primordial B-mode polarization indicating inflationary gravitational waves, whereas joint data analysis attributes this signal to polarized Galactic dust emission.",
+    "gold_claim": "The BICEP2 degree-scale B-mode excess favors a primordial gravitational-wave signal after accounting for available foreground evidence.",
+    "citations": 2,
+    "sentences": 3,
+    "uncited_sentences": [
+      "Different datasets and foreground interpretations explain the differing conclusions between the studies."
+    ],
+    "cited_explanation": "Paper A detected B modes with high signal-to-noise ratio in the map [A077]. Paper B notes that polarized dust emission acts as a potential contaminant to measurements of r [B029].",
+    "evidence_a": "arXiv:1403.3985v3, Section XI.A, PDF p. 19, Figures 10-11: r = 0.20 (+0.07/-0.05), before foreground subtraction. Section XII, PDF p. 22: the authors favor tensors but cannot exclude stronger dust emission.",
+    "evidence_b": "arXiv:1502.00612v2, Section III.B, PDF p. 10, Figure 6: r = 0.048 (+0.035/-0.032). The joint fit detects dust at 5.1 sigma and gives r < 0.12 at 95% confidence. Section VI, PDF p. 15, rejects interpreting the residual as a primordial B-mode detection."
+  },
+  {
+    "pair": "aminazadeh-pair3",
+    "k": 2,
+    "gold": "replication_failure",
+    "assignment1": "replication_failure",
+    "rag": "replication_failure",
+    "assignment1_claim": "Superstitions improve performance on tasks like golfing.",
+    "rag_claim": "Activating a good-luck superstition improves golf putting performance.",
+    "gold_claim": "Calling a golf ball lucky improves performance on a ten-putt golf task.",
+    "citations": 3,
+    "sentences": 3,
+    "uncited_sentences": [],
+    "cited_explanation": "Paper A found that participants performed better with a lucky ball than with a neutral ball [A014]. Paper B found no significant difference in golf putts made between the superstition and control groups [B038]. This constitutes a replication failure because the later study could not reproduce the earlier performance benefit [B038].",
+    "evidence_a": "Experiment 1, Results and discussion, journal p. 1015: lucky-ball participants average 6.42 successful putts; controls average 4.75. The study reports n = 28, p < .05, and Cohen's d = 0.83.",
+    "evidence_b": "Experiment 1, Table 2, journal p. 243: lucky-ball participants average 4.73 successful putts; controls average 4.62. The study reports n = 124, p = .77, and d = 0.05. Table 3 also reports d = 0.05 for the enhanced replication."
+  },
+  {
+    "pair": "aminazadeh-pair1",
+    "k": 5,
+    "gold": "methodological_disagreement",
+    "assignment1": "contradictory_results",
+    "rag": "contradictory_results",
+    "assignment1_claim": "RAdam improves training stability and outperforms vanilla Adam with warmup.",
+    "rag_claim": "Untuned warmup with Adam performs equivalently to RAdam in typical practical settings.",
+    "gold_claim": "Reducing adaptive learning-rate variance explains warmup's stabilizing effect in Adam.",
+    "citations": 3,
+    "sentences": 3,
+    "uncited_sentences": [],
+    "cited_explanation": "RAdam requires less hyperparameter tuning than Adam with warmup on CIFAR10 [A050]. Simple untuned warmup of Adam performs identically to RAdam in typical practical settings [B003]. The exact reason why Adam necessitates warmup remains an unresolved question [B057].",
+    "evidence_a": "Section 3.1, Figures 1-3: Adam-2k and Adam-eps motivate the variance-reduction explanation. Section 4.3 connects RAdam's correction with warmup. Section 5.2, Figure 7: the authors report lower tuning needs than heuristic warmup. Table 2 already reports similar translation performance with tuned warmup.",
+    "evidence_b": "Section 3.2, Figure 1b: correlated moment estimates undermine analysis of the adaptive learning-rate factor alone. The first update has constant magnitude when epsilon equals zero. Section 3.3, Figure 2 examines large initial update magnitudes. Section 5, Tables 1-3 finds similar performance with untuned warmup."
+  },
+  {
+    "pair": "aminazadeh-pair2",
+    "k": 5,
+    "gold": "outdated_information",
+    "assignment1": "outdated_information",
+    "rag": "contradictory_results",
+    "assignment1_claim": "The B-mode polarization excess is caused by primordial gravitational waves rather than galactic dust.",
+    "rag_claim": "The measured B-mode polarization signal originates from primordial gravitational waves rather than galactic dust.",
+    "gold_claim": "The BICEP2 degree-scale B-mode excess favors a primordial gravitational-wave signal after accounting for available foreground evidence.",
+    "citations": 3,
+    "sentences": 3,
+    "uncited_sentences": [],
+    "cited_explanation": "Paper A reported a high-confidence detection of B-mode polarization attributed to primordial gravitational waves [A163]. Paper B found strong evidence for dust and no statistically significant evidence for tensor modes [B023]. This disagreement arises because joint analysis with Planck data accounts for polarized dust emission [B023].",
+    "evidence_a": "arXiv:1403.3985v3, Section XI.A, PDF p. 19, Figures 10-11: r = 0.20 (+0.07/-0.05), before foreground subtraction. Section XII, PDF p. 22: the authors favor tensors but cannot exclude stronger dust emission.",
+    "evidence_b": "arXiv:1502.00612v2, Section III.B, PDF p. 10, Figure 6: r = 0.048 (+0.035/-0.032). The joint fit detects dust at 5.1 sigma and gives r < 0.12 at 95% confidence. Section VI, PDF p. 15, rejects interpreting the residual as a primordial B-mode detection."
+  },
+  {
+    "pair": "aminazadeh-pair3",
+    "k": 5,
+    "gold": "replication_failure",
+    "assignment1": "replication_failure",
+    "rag": "replication_failure",
+    "assignment1_claim": "Superstitions improve performance on tasks like golfing.",
+    "rag_claim": "Activating a superstition improves putting performance.",
+    "gold_claim": "Calling a golf ball lucky improves performance on a ten-putt golf task.",
+    "citations": 3,
+    "sentences": 3,
+    "uncited_sentences": [],
+    "cited_explanation": "Paper A found that participants performed better with an ostensibly lucky ball [A014]. Paper B found that participants told they had a lucky ball performed almost identically to controls [B002]. Paper B failed to replicate the original finding of Paper A [B002].",
+    "evidence_a": "Experiment 1, Results and discussion, journal p. 1015: lucky-ball participants average 6.42 successful putts; controls average 4.75. The study reports n = 28, p < .05, and Cohen's d = 0.83.",
+    "evidence_b": "Experiment 1, Table 2, journal p. 243: lucky-ball participants average 4.73 successful putts; controls average 4.62. The study reports n = 124, p = .77, and d = 0.05. Table 3 also reports d = 0.05 for the enhanced replication."
+  }
+]

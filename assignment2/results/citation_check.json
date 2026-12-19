@@ -1,0 +1,181 @@
+{
+  "method": "AI-assisted comparison of each cited sentence with its passage and original PDF page. Each use of a citation counts separately. See comparison.json for sentences without citations.",
+  "checks": [
+    {
+      "setup": "k2",
+      "pair": "aminazadeh-pair1",
+      "statement": "Paper A proposes RAdam to explicitly rectify the variance of the adaptive learning rate [A007].",
+      "citation": "[A007]",
+      "pdf": "radam.pdf",
+      "page": 2,
+      "section": "1 INTRODUCTION",
+      "support": "full",
+      "reason": "The authors say RAdam corrects the variance of the adaptive learning rate"
+    },
+    {
+      "setup": "k2",
+      "pair": "aminazadeh-pair1",
+      "statement": "Paper B demonstrates that simple untuned warmup of Adam performs identically to RAdam [B003].",
+      "citation": "[B003]",
+      "pdf": "warmup.pdf",
+      "page": 1,
+      "section": "Abstract",
+      "support": "partial",
+      "reason": "The paper says the two methods perform almost the same, not exactly the same"
+    },
+    {
+      "setup": "k2",
+      "pair": "aminazadeh-pair2",
+      "statement": "Paper A detected B modes with high signal-to-noise ratio in the map [A077].",
+      "citation": "[A077]",
+      "pdf": "bicep2014v3.pdf",
+      "page": 10,
+      "section": "VII.B. E and B maps",
+      "support": "full",
+      "reason": "The paper reports a high signal-to-noise ratio in the B-mode map"
+    },
+    {
+      "setup": "k2",
+      "pair": "aminazadeh-pair2",
+      "statement": "Paper B notes that polarized dust emission acts as a potential contaminant to measurements of r [B029].",
+      "citation": "[B029]",
+      "pdf": "bicepplanck2015v2.pdf",
+      "page": 5,
+      "section": "I. INTRODUCTION",
+      "support": "full",
+      "reason": "The paper says dust can affect the measurement of r"
+    },
+    {
+      "setup": "k2",
+      "pair": "aminazadeh-pair3",
+      "statement": "Paper A found that participants performed better with a lucky ball than with a neutral ball [A014].",
+      "citation": "[A014]",
+      "pdf": "superstition2010.pdf",
+      "page": 2,
+      "section": "Experiment 1 / Results and discussion",
+      "support": "full",
+      "reason": "The lucky ball group made 6.42 putts on average and the control group made 4.75"
+    },
+    {
+      "setup": "k2",
+      "pair": "aminazadeh-pair3",
+      "statement": "Paper B found no significant difference in golf putts made between the superstition and control groups [B038].",
+      "citation": "[B038]",
+      "pdf": "superstition2014.pdf",
+      "page": 5,
+      "section": "Table 2",
+      "support": "full",
+      "reason": "The difference was 0.11 putts and the 95% confidence interval from -0.62 to 0.83 includes zero"
+    },
+    {
+      "setup": "k2",
+      "pair": "aminazadeh-pair3",
+      "statement": "This constitutes a replication failure because the later study could not reproduce the earlier performance benefit [B038].",
+      "citation": "[B038]",
+      "pdf": "superstition2014.pdf",
+      "page": 5,
+      "section": "Table 2",
+      "support": "partial",
+      "reason": "Table 2 shows the later result but does not show the earlier benefit that Gemini compares it with"
+    },
+    {
+      "setup": "k5",
+      "pair": "aminazadeh-pair1",
+      "statement": "RAdam requires less hyperparameter tuning than Adam with warmup on CIFAR10 [A050].",
+      "citation": "[A050]",
+      "pdf": "radam.pdf",
+      "page": 8,
+      "section": "5.2 COMPARING TO HEURISTIC WARMUP",
+      "support": "full",
+      "reason": "The authors say RAdam needed less tuning in the CIFAR10 test"
+    },
+    {
+      "setup": "k5",
+      "pair": "aminazadeh-pair1",
+      "statement": "Simple untuned warmup of Adam performs identically to RAdam in typical practical settings [B003].",
+      "citation": "[B003]",
+      "pdf": "warmup.pdf",
+      "page": 1,
+      "section": "Abstract",
+      "support": "partial",
+      "reason": "The paper says performance was about the same, while Gemini says it was identical"
+    },
+    {
+      "setup": "k5",
+      "pair": "aminazadeh-pair1",
+      "statement": "The exact reason why Adam necessitates warmup remains an unresolved question [B057].",
+      "citation": "[B057]",
+      "pdf": "warmup.pdf",
+      "page": 7,
+      "section": "6.1 Extended Warmup Periods",
+      "support": "partial",
+      "reason": "The open question is why Adam needs a long warmup, not why it needs any warmup"
+    },
+    {
+      "setup": "k5",
+      "pair": "aminazadeh-pair2",
+      "statement": "Paper A reported a high-confidence detection of B-mode polarization attributed to primordial gravitational waves [A163].",
+      "citation": "[A163]",
+      "pdf": "bicep2014v3.pdf",
+      "page": 22,
+      "section": "XII. CONCLUSIONS",
+      "support": "partial",
+      "reason": "The authors favored gravitational waves as an explanation but also allowed for dust"
+    },
+    {
+      "setup": "k5",
+      "pair": "aminazadeh-pair2",
+      "statement": "Paper B found strong evidence for dust and no statistically significant evidence for tensor modes [B023].",
+      "citation": "[B023]",
+      "pdf": "bicepplanck2015v2.pdf",
+      "page": 4,
+      "section": "Abstract",
+      "support": "full",
+      "reason": "The joint analysis found strong evidence for dust and no significant evidence for tensor modes"
+    },
+    {
+      "setup": "k5",
+      "pair": "aminazadeh-pair2",
+      "statement": "This disagreement arises because joint analysis with Planck data accounts for polarized dust emission [B023].",
+      "citation": "[B023]",
+      "pdf": "bicepplanck2015v2.pdf",
+      "page": 4,
+      "section": "Abstract",
+      "support": "partial",
+      "reason": "The passage explains how the joint analysis included dust but cannot by itself explain why both studies differed"
+    },
+    {
+      "setup": "k5",
+      "pair": "aminazadeh-pair3",
+      "statement": "Paper A found that participants performed better with an ostensibly lucky ball [A014].",
+      "citation": "[A014]",
+      "pdf": "superstition2010.pdf",
+      "page": 2,
+      "section": "Experiment 1 / Results and discussion",
+      "support": "full",
+      "reason": "The original study reports better putting with the lucky ball"
+    },
+    {
+      "setup": "k5",
+      "pair": "aminazadeh-pair3",
+      "statement": "Paper B found that participants told they had a lucky ball performed almost identically to controls [B002].",
+      "citation": "[B002]",
+      "pdf": "superstition2014.pdf",
+      "page": 1,
+      "section": "Abstract",
+      "support": "full",
+      "reason": "The replication reports almost the same scores for both groups"
+    },
+    {
+      "setup": "k5",
+      "pair": "aminazadeh-pair3",
+      "statement": "Paper B failed to replicate the original finding of Paper A [B002].",
+      "citation": "[B002]",
+      "pdf": "superstition2014.pdf",
+      "page": 1,
+      "section": "Abstract",
+      "support": "full",
+      "reason": "The authors say they could not repeat the original result"
+    }
+  ]
+}

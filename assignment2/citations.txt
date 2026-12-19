@@ -1,0 +1,7 @@
+Use the retrieved passages below. Each one has a unique ID, PDF page and section.
+End EVERY explanation sentence with its supporting passage ID in square brackets before the period.
+Use the exact IDs provided. Use separate brackets for separate passages.
+Cite both papers in the explanation. If a sentence compares papers, cite evidence from each.
+Write one testable statement per sentence. Prefer concrete findings to general claims.
+Do not infer a cause from missing information. Do not treat a cited study as the authors' own finding.
+Keep citations out of conflicting_claim and conflict_type.
